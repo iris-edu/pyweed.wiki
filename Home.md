@@ -1,1 +1,1 @@
-Welcome to the pyweed wiki!
+PyWEED
